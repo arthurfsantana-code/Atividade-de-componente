@@ -1,0 +1,70 @@
+.travel-card {
+    background: #fffdf8;
+    border: 1px solid #d8d1c5;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.travel-card:hover {
+    box-shadow: 8px 8px 0 #e9c7b8;
+    transform: translateY(-4px);
+}
+
+.travel-image {
+    display: block;
+    height: 210px;
+    object-fit: cover;
+    width: 100%;
+}
+
+.travel-card-content {
+    padding: 22px;
+}
+
+.region,
+.children-text {
+    color: #bb5e47;
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.travel-card h3 {
+    color: #1d3f43;
+    font-size: 30px;
+    font-weight: 400;
+    margin: 8px 0;
+}
+
+.note {
+    color: #68736e;
+    line-height: 1.6;
+    min-height: 52px;
+}
+
+.card-footer {
+    align-items: center;
+    border-top: 1px solid #e7e0d5;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 22px;
+    padding-top: 16px;
+}
+
+.card-footer button {
+    background: transparent;
+    border: 1px solid #bb5e47;
+    border-radius: 50%;
+    color: #bb5e47;
+    cursor: pointer;
+    font-size: 22px;
+    height: 36px;
+    line-height: 1;
+    width: 36px;
+}
+
+.card-footer button:hover {
+    background: #bb5e47;
+    color: #fffdf8;
+}
