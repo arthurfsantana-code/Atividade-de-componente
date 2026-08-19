@@ -10,6 +10,10 @@
     transform: translateY(-4px);
 }
 
+.travel-card {
+    transition: transform 180ms ease, box-shadow 180ms ease;
+}
+
 .travel-image {
     display: block;
     height: 210px;

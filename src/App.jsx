@@ -10,13 +10,13 @@ const discoveries = [
   {
     place: 'Praia do Sono',
     region: 'Rio de Janeiro',
-    note: 'Um lugar para desacelerar, ouvir o mar e deixar o celular quieto.',
+    note: 'Um lugar tranquilo para descansar.',
     image: imgCard,
   },
   {
     place: 'Serra do Cipó',
     region: 'Minas Gerais',
-    note: 'Trilhas, água gelada e aquela sensação boa de ter saído da rotina.',
+    note: 'Um lugar bonito para fazer trilhas.',
     image: imgCardTwo,
   },
 ]
@@ -33,18 +33,18 @@ function App() {
 
       <Banner>
         <div className="hero-content">
-          <p className="label">diário de viagem</p>
-          <h1>Um lugar novo muda o jeito de olhar o dia.</h1>
-          <p>Uma coleção de destinos que eu gostaria de conhecer e de histórias que cabem na mochila.</p>
-          <a href="#descobertas">ver descobertas ↓</a>
+          <p className="label">meu diário</p>
+          <h1>Lugares que quero conhecer.</h1>
+          <p>Alguns lugares que tenho vontade de visitar.</p>
+          <a href="#descobertas">ver lugares ↓</a>
         </div>
       </Banner>
 
       <section className="discoveries" id="descobertas">
         <div className="section-title">
           <div>
-            <p className="label">anotações recentes</p>
-            <h2>Para onde vamos?</h2>
+            <p className="label">lugares salvos</p>
+            <h2>Minhas escolhas</h2>
           </div>
           <span>{discoveries.length} lugares salvos</span>
         </div>
@@ -69,7 +69,7 @@ function App() {
         </p>
       </section>
 
-      <footer className="site-footer">feito com curiosidade e vontade de conhecer o mundo.</footer>
+      <footer className="site-footer">feito por mim em React.</footer>
     </main>
   )
 }
