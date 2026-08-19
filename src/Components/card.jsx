@@ -10,7 +10,7 @@ const Card = ({ place, region, note, image, onFavorite, children }) => {
         <p className="note">{note}</p>
         <div className="card-footer">
           <span className="children-text">{children}</span>
-          <button type="button" onClick={() => onFavorite(place)} aria-label={`Favoritar ${place}`}>♡</button>
+          <button type="button" onClick={() => onFavorite(place)} aria-label={`Favoritar ${place}`}>favoritar</button>
         </div>
       </div>
     </article>
