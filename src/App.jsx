@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import Card from './Components/Card.jsx'
+import Card from './Components/card.jsx'
 import Banner from './Components/Banner.jsx'
 import './App.css'
 
