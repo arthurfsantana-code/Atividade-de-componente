@@ -27,24 +27,23 @@ function App() {
   return (
     <main className="travel-page">
       <header className="site-header">
-        <p className="logo">caderno de fora</p>
-        <span>pequenas descobertas</span>
+        <p className="logo">Lugares que quero conhecer</p>
       </header>
 
       <Banner>
         <div className="hero-content">
-          <p className="label">meu diário</p>
-          <h1>Lugares que quero conhecer.</h1>
-          <p>Alguns lugares que tenho vontade de visitar.</p>
-          <a href="#descobertas">ver lugares ↓</a>
+          <p className="label">meu componente</p>
+          <h1>Minha lista de viagens</h1>
+          <p>Alguns lugares que eu gostaria de visitar um dia.</p>
+          <a href="#descobertas">ver lugares</a>
         </div>
       </Banner>
 
       <section className="discoveries" id="descobertas">
         <div className="section-title">
           <div>
-            <p className="label">lugares salvos</p>
-            <h2>Minhas escolhas</h2>
+            <p className="label">lista</p>
+            <h2>Lugares salvos</h2>
           </div>
           <span>{discoveries.length} lugares salvos</span>
         </div>
@@ -59,7 +58,7 @@ function App() {
               image={discovery.image}
               onFavorite={setFavorite}
             >
-              <span>ler anotação</span>
+              <span>mais informações</span>
             </Card>
           ))}
         </div>
@@ -69,7 +68,7 @@ function App() {
         </p>
       </section>
 
-      <footer className="site-footer">feito por mim em React.</footer>
+      <footer className="site-footer">Projeto feito em React.</footer>
     </main>
   )
 }

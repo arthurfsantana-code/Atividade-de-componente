@@ -341,3 +341,101 @@
     padding-right: 20px;
   }
 }
+
+/* Versao simples da atividade */
+.travel-page {
+  background: #f5f5f5;
+  color: #444;
+  min-height: 100vh;
+}
+
+.site-header {
+  background: #fff;
+  border-bottom: 1px solid #ddd;
+  max-width: none;
+  padding: 18px 8%;
+}
+
+.logo {
+  color: #333;
+  font-size: 20px;
+}
+
+.site-header span {
+  display: none;
+}
+
+.hero {
+  background: #e8eef0;
+  color: #333;
+  margin: 30px auto 0;
+  max-width: 800px;
+  padding: 45px 8%;
+}
+
+.label {
+  color: #55737a;
+}
+
+.hero h1,
+.section-title h2,
+.travel-card h3 {
+  color: #333;
+}
+
+.hero h1 {
+  font-size: 46px;
+  letter-spacing: 0;
+}
+
+.hero-content > p:not(.label) {
+  color: #555;
+  font-size: 16px;
+}
+
+.hero a {
+  color: #315d66;
+  text-decoration: underline;
+}
+
+.discoveries {
+  max-width: 800px;
+  padding: 50px 8% 35px;
+}
+
+.section-title h2 {
+  font-size: 30px;
+}
+
+.card-list {
+  gap: 18px;
+}
+
+.travel-card {
+  border-radius: 4px;
+}
+
+.travel-card:hover {
+  box-shadow: 0 3px 10px #ddd;
+  transform: none;
+}
+
+.travel-image {
+  height: 160px;
+}
+
+.travel-card-content {
+  padding: 18px;
+}
+
+.travel-card h3 {
+  font-size: 25px;
+}
+
+.card-footer button {
+  border-radius: 3px;
+  font-size: 12px;
+  height: auto;
+  padding: 8px 10px;
+  width: auto;
+}
